@@ -452,7 +452,7 @@ def attendance_report():
             attendance.attendance_id,
             attendance.attendance_date,
             attendance.attendance_status,
-            attendance.remark,
+            
 
             students.first_name,
             students.last_name,
@@ -689,7 +689,7 @@ def student_tasks():
         student_tasks.submission_status,
         student_tasks.marks_obtained,
         student_tasks.submission_date,
-        student_tasks.remark,
+        
 
         students.first_name,
         students.last_name,
